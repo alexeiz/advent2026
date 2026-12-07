@@ -14,5 +14,6 @@ run-release = { cmd = "./build/release/advent2026", depends-on = ["release"] }
 [dependencies]
 clang = ">=23.1.7,<24"
 clangxx = ">=23.1.7,<24"
+clang-tools = ">=23.1.7,<24"
 cmake = ">=4.5.1,<5"
 ninja = ">=1.13.2,<2"
